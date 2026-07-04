@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<title>Comment ajouter une playlist M3U à l'application Smarters</title>
+<meta name="description" content="Dans Add User, choisissez M3U/URL et collez le lien de votre playlist. Smarters Pro reconnaît automatiquement canaux et EPG pour faciliter l'import et l'organisation.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Comment ajouter une playlist M3U à l'application Smarters","inLanguage":"fr","url":"https://iptvsmarters-officiel.com/smarters-2026/","publisher":{"@type":"Organization","name":"IPTV Smarters Officiel"}}</script>
+<script>document.addEventListener('DOMContentLoaded',function(){var c=document.createElement('link');c.rel='canonical';c.href=window.location.href;document.head.appendChild(c);});</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'IBM Plex Sans',sans-serif;background:#fff;color:#161616;line-height:1.85}
+a{color:#0f62fe;text-decoration:none;font-weight:700}
+a:hover{color:#0043ce}
+
+.topbar{background:#161616;padding:9px 40px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.topbar .tl{font-size:0.88rem;font-weight:600;color:#f4f4f4;letter-spacing:0.5px}
+.topbar .tr{display:flex;gap:20px}
+.topbar .tr span{color:#6f6f6f;font-size:0.78rem}
+
+.nav{background:#fff;border-bottom:1px solid #e0e0e0;padding:0 40px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:99;box-shadow:0 1px 4px rgba(0,0,0,0.06)}
+.nav-logo{font-size:1rem;font-weight:700;color:#161616;padding:13px 0;letter-spacing:-0.3px}
+.nav-logo b{color:#0f62fe}
+.nav-links a{color:#525252;font-size:0.83rem;padding:8px 12px;text-decoration:none;font-weight:500;display:inline-block;transition:all .2s;border-bottom:2px solid transparent}
+.nav-links a:hover{color:#0f62fe;border-bottom-color:#0f62fe}
+
+/* HERO — clean Swiss grid */
+.hero{background:#f4f4f4;padding:72px 40px;border-bottom:3px solid #0f62fe}
+.hero-inner{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:1fr 320px;gap:52px;align-items:start}
+@media(max-width:760px){.hero-inner{grid-template-columns:1fr}}
+.hero-eyebrow{font-size:0.72rem;font-weight:600;letter-spacing:2px;color:#0f62fe;margin-bottom:16px;text-transform:uppercase}
+.hero h1{font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:700;color:#161616;line-height:1.2;margin-bottom:16px;letter-spacing:-0.5px}
+.hero h1 span{color:#0f62fe}
+.hero-p{color:#525252;font-size:0.97rem;max-width:460px}
+.code-block{background:#161616;border-radius:4px;padding:20px 22px;font-family:'IBM Plex Mono',monospace}
+.cb-label{color:#6f6f6f;font-size:0.68rem;letter-spacing:2px;margin-bottom:10px;display:block;text-transform:uppercase}
+.cb-line{font-size:0.85rem;padding:4px 0;border-bottom:1px solid #262626}
+.cb-line:last-child{border-bottom:none}
+.cb-line .cbk{color:#42be65}
+.cb-line .cbv{color:#f4f4f4}
+
+.intro-wrap{max-width:860px;margin:0 auto;padding:44px 40px 0}
+.intro-card{background:#fff;border-left:4px solid #0f62fe;padding:28px 32px;font-size:1.04rem;color:#161616;line-height:1.9;border:1px solid #e0e0e0;border-left:4px solid #0f62fe}
+
+.section{padding:60px 40px}
+.section.alt{background:#f4f4f4}
+.wrap{max-width:900px;margin:0 auto}
+.eyebrow{display:inline-block;background:#0f62fe;color:#fff;font-size:0.68rem;font-weight:600;letter-spacing:2px;padding:4px 12px;margin-bottom:14px;text-transform:uppercase}
+.sh{font-size:1.6rem;color:#161616;margin-bottom:14px;font-weight:700;letter-spacing:-0.3px}
+
+.step-list{display:flex;flex-direction:column;gap:0;border:1px solid #e0e0e0;margin:16px 0 28px;overflow:hidden}
+.sl{display:flex;gap:0;border-bottom:1px solid #e0e0e0}
+.sl:last-child{border-bottom:none}
+.sl .sn{background:#0f62fe;color:#fff;font-size:0.82rem;font-weight:700;width:56px;min-width:56px;display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono',monospace;flex-shrink:0}
+.sl .sc{padding:18px 22px}
+.sl h4{color:#161616;font-size:0.9rem;font-weight:600;margin-bottom:4px}
+.sl p{color:#525252;font-size:0.88rem;margin:0;line-height:1.6}
+
+.format-table{width:100%;border-collapse:collapse;margin:10px 0 28px;border:1px solid #e0e0e0}
+.format-table thead th{background:#161616;color:#f4f4f4;padding:12px 16px;text-align:left;font-size:0.8rem;font-weight:600;letter-spacing:0.5px}
+.format-table tbody td{padding:12px 16px;font-size:0.88rem;border-bottom:1px solid #e0e0e0;color:#161616;background:#fff;font-family:'IBM Plex Mono',monospace;font-size:0.83rem}
+.format-table tbody tr:hover td{background:#f4f4f4}
+.format-table tbody tr:last-child td{border-bottom:none}
+
+.note{background:#edf5ff;border-left:4px solid #0f62fe;padding:18px 22px;margin:24px 0;font-size:0.95rem;color:#161616}
+.note strong{color:#0f62fe}
+
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:16px 0 28px}
+@media(max-width:640px){.two-col{grid-template-columns:1fr}}
+.tc{background:#fff;border:1px solid #e0e0e0;padding:20px 18px;border-top:2px solid #0f62fe}
+.tc h4{color:#161616;font-size:0.9rem;font-weight:600;margin-bottom:6px}
+.tc p{color:#525252;font-size:0.86rem;margin:0;line-height:1.6}
+
+h2{font-size:1.4rem;color:#161616;margin:32px 0 14px;padding-bottom:8px;border-bottom:1px solid #e0e0e0;font-weight:700}
+p{margin-bottom:18px;font-size:0.96rem;color:#525252}
+
+footer{background:#161616;padding:24px 40px;text-align:center;border-top:3px solid #0f62fe}
+footer p{color:#393939;font-size:0.8rem;margin:0;letter-spacing:0.5px}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="tl">IPTV Smarters Officiel</div><div class="tr"><span>Playlist M3U</span><span>Import EPG</span></div></div>
+<nav class="nav"><div class="nav-logo">Smarters<b>M3U</b></div><div class="nav-links"><a href="#">M3U Guide</a><a href="#">EPG</a><a href="#">Chaînes</a></div></nav>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-eyebrow">Guide Playlist M3U</div>
+      <h1>Ajouter une Playlist <span>M3U</span> à Smarters</h1>
+      <p class="hero-p">Le format M3U est le standard universel des playlists IPTV. Smarters l'importe en quelques secondes avec détection automatique des canaux et de l'EPG.</p>
+    </div>
+    <div class="code-block">
+      <span class="cb-label">// Format M3U Standard</span>
+      <div class="cb-line"><span class="cbk">#EXTM3U</span></div>
+      <div class="cb-line"><span class="cbk">#EXTINF:</span><span class="cbv">-1,Chaîne 1</span></div>
+      <div class="cb-line"><span class="cbv">http://server.com/stream</span></div>
+      <div class="cb-line"><span class="cbk">#EXTINF:</span><span class="cbv">-1,Chaîne 2</span></div>
+      <div class="cb-line"><span class="cbv">http://server.com/stream2</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="intro-wrap">
+  <div class="intro-card">Dans « Add User », choisissez l'option M3U/URL et collez le lien de votre playlist. <a href="https://iptvsmarters-officiel.com/smarters-2026/"><strong>iptv smarters pro</strong></a> reconnaîtra automatiquement les canaux et l'EPG, facilitant l'import et l'organisation des chaînes.</div>
+</div>
+
+<section class="section">
+  <div class="wrap">
+    <p>Le format M3U est né dans les années 1990 comme un simple fichier texte listant des URLs de médias. Depuis, il est devenu le standard de facto pour la distribution de playlists IPTV. Pratiquement tous les fournisseurs IPTV proposent un lien M3U comme alternative aux identifiants Xtream Codes, ce qui rend la compréhension de ce format essentielle pour tout utilisateur de Smarters.</p>
+    <p>Une URL M3U fournie par votre fournisseur pointe généralement vers un fichier généré dynamiquement sur le serveur, incluant toutes les chaînes auxquelles votre abonnement vous donne accès. Ce fichier se met à jour automatiquement lorsque votre fournisseur modifie sa liste de chaînes, ce qui signifie que Smarters reflète ces changements à chaque synchronisation sans aucune action de votre part.</p>
+    <p>La gestion des grandes listes M3U est l'un des points forts de Smarters. Là où d'autres applications ralentissent ou plantent avec des playlists de plusieurs milliers de chaînes, Smarters utilise un système d'indexation qui charge la liste en arrière-plan et la rend disponible en quelques secondes, même lorsqu'elle contient dix mille entrées ou plus.</p>
+
+    <span class="eyebrow">Procédure d'Import</span>
+    <h2 class="sh" style="border:none;margin-top:10px;">Étapes d'Ajout d'une Playlist M3U</h2>
+    <div class="step-list">
+      <div class="sl"><div class="sn">01</div><div class="sc"><h4>Ouvrir Add User dans Smarters</h4><p>Depuis l'écran d'accueil, appuyez sur « Add User » ou l'icône d'ajout. Si vous avez déjà un compte configuré, accédez à la gestion des profils.</p></div></div>
+      <div class="sl"><div class="sn">02</div><div class="sc"><h4>Sélectionner le Type M3U / URL</h4><p>Dans le menu déroulant « Type de connexion », choisissez « M3U URL » ou « Load Your Playlist / M3U ». Ne confondez pas avec Xtream Codes qui nécessite identifiant et mot de passe.</p></div></div>
+      <div class="sl"><div class="sn">03</div><div class="sc"><h4>Coller le Lien M3U</h4><p>Dans le champ URL, collez exactement le lien fourni par votre prestataire IPTV. Vérifiez qu'il ne manque aucun caractère, notamment si l'URL contient un token ou une clé d'authentification.</p></div></div>
+      <div class="sl"><div class="sn">04</div><div class="sc"><h4>Valider et Attendre l'Import</h4><p>Appuyez sur « Add User » ou « Confirm ». Smarters contacte l'URL, télécharge la liste et l'indexe. La durée dépend du nombre de chaînes — de quelques secondes à une minute pour les très grandes listes.</p></div></div>
+      <div class="sl"><div class="sn">05</div><div class="sc"><h4>Configurer l'EPG (Optionnel)</h4><p>Si votre fournisseur propose une URL EPG séparée, ajoutez-la dans les paramètres du profil pour activer l'affichage du guide des programmes sur 7 jours.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <h2>Formats M3U Supportés par Smarters</h2>
+    <table class="format-table">
+      <thead><tr><th>Format</th><th>Extension</th><th>Compatibilité</th><th>Remarque</th></tr></thead>
+      <tbody>
+        <tr><td>M3U Standard</td><td>.m3u</td><td>Complète</td><td>Format de base, universel</td></tr>
+        <tr><td>M3U Extended</td><td>.m3u8</td><td>Complète</td><td>Avec métadonnées EXTINF</td></tr>
+        <tr><td>HLS Live</td><td>.m3u8</td><td>Complète</td><td>Flux adaptatif HTTP</td></tr>
+        <tr><td>M3U avec EPG</td><td>.m3u</td><td>Complète</td><td>tvg-id et tvg-logo inclus</td></tr>
+      </tbody>
+    </table>
+    <div class="two-col">
+      <div class="tc"><h4>M3U avec Token d'Authentification</h4><p>Certains fournisseurs incluent un token dans l'URL M3U. Ce token expire régulièrement — pensez à mettre à jour l'URL dans les paramètres du profil si les chaînes cessent de se charger.</p></div>
+      <div class="tc"><h4>Rafraîchissement Automatique de la Liste</h4><p>Activez l'option de synchronisation périodique dans les paramètres du profil pour que Smarters recharge la liste M3U automatiquement à chaque démarrage ou à intervalles définis.</p></div>
+    </div>
+    <div class="note"><strong>Organisation des chaînes :</strong> Après l'import, utilisez les groupes personnalisés pour réorganiser les chaînes selon vos préférences, indépendamment de la structure fournie par le prestataire dans le fichier M3U. Cette organisation est sauvegardée localement et résiste aux mises à jour de la playlist.</div>
+    <p>L'un des avantages méconnus du format M3U dans Smarters est la possibilité d'importer plusieurs playlists de fournisseurs différents dans le même profil. Les chaînes sont fusionnées et accessibles depuis une interface unifiée, ce qui évite de jongler entre plusieurs applications ou profils pour accéder à des contenus venant de sources différentes. Cette fonctionnalité est particulièrement utile pour les utilisateurs ayant plusieurs abonnements IPTV spécialisés.</p>
+  </div>
+</section>
+
+<footer><p>© 2026 IPTV Smarters Officiel — Tous droits réservés</p></footer>
+</body>
+</html>
